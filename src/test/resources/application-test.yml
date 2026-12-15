@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: "jdbc:sqlite:file:todo-${random.uuid}?mode=memory&cache=shared"
+    hikari:
+      maximum-pool-size: 1
+      minimum-idle: 1
+      max-lifetime: 0
